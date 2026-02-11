@@ -9,3 +9,9 @@ A modern, fully responsive flower shop website built with HTML, CSS and JS. This
 
 ---
 
+## Login info
+```bash
+    Mobile Number = 12345678912
+    Pin Number = 1234
+```
+---
