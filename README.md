@@ -1,16 +1,18 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:0b1f4b,55:0874f2,100:38bdf8&height=190&section=header&text=Payooo%20Mobile%20Bank%20App&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Mobile%20Financial%20Services%20(MFS)%20Web%20App%20%E2%80%A2%20Tailwind%20v4%20%2B%20DaisyUI%20v5&descAlignY=66&descSize=15" alt="Payooo Mobile Bank App Banner" width="100%" />
-</p>
+<div align="center">
+  <img src="./assets/Group.png" alt="Payooo Logo" height="64" />
+  <h1>Payooo Mobile Bank App</h1>
+  <p>A clean, mobile-first FinTech &amp; Mobile Financial Services (MFS) web application built with Tailwind CSS v4, DaisyUI v5, Vite, and Vanilla JavaScript.</p>
 
-<p align="center">
-  <a href="https://shariar-ahamed.github.io/payooo-mobile-bank-app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Launch_Payooo-0874F2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo" />
-  </a>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-v4.1-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
-  <img src="https://img.shields.io/badge/DaisyUI-v5-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white" alt="DaisyUI v5" />
-  <img src="https://img.shields.io/badge/JavaScript-ES6_DOM-F7DF1E?style=for-the-badge&logo=javascript&logoColor=141414" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Vite-v7.1-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite v7" />
-</p>
+  <p>
+    <a href="https://shariar-ahamed.github.io/payooo-mobile-bank-app/">
+      <img src="https://img.shields.io/badge/Live_Demo-Launch_App-0874F2?style=flat-square&logo=githubpages&logoColor=white" alt="Live Demo" />
+    </a>
+    <img src="https://img.shields.io/badge/Tailwind_CSS-v4.1-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
+    <img src="https://img.shields.io/badge/DaisyUI-v5-5A0EF8?style=flat-square&logo=daisyui&logoColor=white" alt="DaisyUI v5" />
+    <img src="https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=flat-square&logo=javascript&logoColor=141414" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/Vite-v7.1-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite v7" />
+  </p>
+</div>
 
 ---
 
